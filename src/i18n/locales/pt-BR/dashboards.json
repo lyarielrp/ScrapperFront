@@ -1,0 +1,241 @@
+{
+  "executive": {
+    "title": "Visão Geral Executiva",
+    "subtitle": "Principais métricas e indicadores de desempenho para tomada de decisão executiva"
+  },
+  "ecommerce": {
+    "title": "E-commerce",
+    "subtitle": "Receita, pedidos, produtos e atividade da loja em tempo real",
+    "kpi": {
+      "revenue": "Receita Total",
+      "orders": "Total de Pedidos",
+      "aov": "Ticket Médio",
+      "conversion": "Taxa de Conversão",
+      "refunds": "Taxa de Reembolso"
+    },
+    "widgets": {
+      "revenue": "Visão Geral da Receita",
+      "channels": "Vendas por Canal",
+      "products": "Principais Produtos",
+      "funnel": "Funil de Conversão",
+      "realtimeOrders": "Pedidos em Tempo Real",
+      "liveVisitors": "Visitantes Online"
+    }
+  },
+  "projects": {
+    "title": "Projetos e Entrega",
+    "subtitle": "Acompanhe o progresso, riscos e carga de trabalho da equipe em tempo real",
+    "filters": {
+      "team": "Equipe",
+      "owner": "Responsável",
+      "status": "Status"
+    },
+    "kpi": {
+      "active": "Projetos Ativos",
+      "onTrack": "No Prazo",
+      "atRisk": "Em Risco",
+      "delayed": "Atrasados",
+      "overdueTasks": "Tarefas Vencidas",
+      "avgUtilization": "Utilização Média",
+      "avgCycleTime": "Tempo Médio de Ciclo"
+    },
+    "widgets": {
+      "health": "Saúde do Projeto",
+      "burn": "Gráfico de Burndown",
+      "workloadTeam": "Carga de Trabalho da Equipe",
+      "workloadMember": "Carga de Trabalho do Membro",
+      "milestones": "Próximos Marcos",
+      "risks": "Riscos do Projeto",
+      "velocity": "Tendência de Velocidade",
+      "budget": "Visão Geral do Orçamento"
+    },
+    "status": {
+      "onTrack": "No Prazo",
+      "atRisk": "Em Risco",
+      "delayed": "Atrasado",
+      "completed": "Concluído"
+    }
+  },
+  "sales": {
+    "title": "Vendas e CRM",
+    "filters": {
+      "team": "Equipe",
+      "region": "Região",
+      "owner": "Responsável"
+    },
+    "kpi": {
+      "pipeline": "Pipeline",
+      "commit": "Comprometido",
+      "bestCase": "Melhor Caso",
+      "closedWon": "Fechado Ganho",
+      "winRate": "Taxa de Vitória",
+      "avgDealSize": "Tamanho Médio do Negócio",
+      "cycleLength": "Ciclo de Vendas"
+    },
+    "widgets": {
+      "pipelineFunnel": "Funil de Pipeline",
+      "forecast": "Previsão vs Cota",
+      "winRate": "Tendência da Taxa de Vitória",
+      "avgDealSize": "Tamanho Médio do Negócio",
+      "cycleLength": "Duração do Ciclo de Vendas",
+      "repLeaderboard": "Ranking de Representantes",
+      "activitiesHeatmap": "Mapa de Calor de Atividades",
+      "atRisk": "Oportunidades em Risco",
+      "topAccounts": "Principais Contas",
+      "locations": {
+        "title": "Vendas por Localização",
+        "subtitle": "De onde vem sua receita",
+        "country": "País",
+        "orders": "Pedidos",
+        "revenue": "Receita"
+      }
+    }
+  },
+  "shipments": {
+    "title": "Rastreamento de Envios",
+    "subtitle": "Monitore localizações em tempo real, status e progresso de entrega",
+    "kpi": {
+      "active": "Envios Ativos",
+      "inTransit": "Em Trânsito",
+      "delivered": "Entregues Hoje",
+      "delayed": "Atrasados"
+    },
+    "filters": {
+      "search": "Buscar por ID de rastreamento ou destino",
+      "allStatus": "Todos os Status",
+      "allCarriers": "Todas as Transportadoras",
+      "anyDate": "Qualquer Data",
+      "moreFilters": "Mais Filtros",
+      "today": "Hoje",
+      "week": "Últimos 7 Dias",
+      "month": "Últimos 30 Dias",
+      "custom": "Intervalo Personalizado"
+    },
+    "status": {
+      "pending": "Pendente",
+      "picked_up": "Coletado",
+      "in_transit": "Em Trânsito",
+      "out_for_delivery": "Saiu para Entrega",
+      "delivered": "Entregue",
+      "delayed": "Atrasado",
+      "exception": "Exceção",
+      "cancelled": "Cancelado",
+      "returned": "Devolvido"
+    },
+    "priority": {
+      "low": "Baixa",
+      "medium": "Média",
+      "high": "Alta",
+      "urgent": "Urgente"
+    },
+    "actions": {
+      "viewDetails": "Ver Detalhes",
+      "trackOnCarrier": "Rastrear no Site da Transportadora",
+      "createShipment": "Criar Envio",
+      "import": "Importar",
+      "export": "Exportar"
+    },
+    "tabs": {
+      "all": "Todos",
+      "transit": "Em Trânsito",
+      "delivered": "Entregues",
+      "delayed": "Atrasados"
+    },
+    "live": {
+      "live": "AO VIVO",
+      "autoRefresh": "Atualização automática",
+      "refresh": "Atualizar"
+    },
+    "empty": {
+      "title": "Nenhum envio encontrado",
+      "description": "Tente ajustar os filtros ou criar um novo envio"
+    },
+    "errors": {
+      "loadFailed": "Falha ao carregar envios",
+      "loadFailedDescription": "Ocorreu um erro ao carregar os dados de envios. Por favor, tente novamente."
+    },
+    "table": {
+      "recentShipments": "Envios Recentes",
+      "trackingId": "ID de Rastreamento",
+      "status": "Status",
+      "origin": "Origem",
+      "destination": "Destino",
+      "eta": "ETA",
+      "updated": "Atualizado",
+      "carrier": "Transportadora",
+      "trackingNumber": "Número de Rastreamento",
+      "postalCode": "CEP",
+      "fullAddress": "Endereço Completo",
+      "progress": "Progresso",
+      "route": "Rota",
+      "distance": "Distância",
+      "duration": "Duração",
+      "lateDuration": "{{minutes}} min de atraso",
+      "onTime": "No Prazo",
+      "viewInMap": "Ver no Mapa",
+      "rescheduleDelivery": "Reagendar Entrega",
+      "contactCustomer": "Contatar Cliente"
+    },
+    "stats": {
+      "onTimeDeliveryRate": "Taxa de Entrega no Prazo",
+      "avgDeliveryTime": "Tempo Médio de Entrega",
+      "delayed": "Atrasados",
+      "recentActivity": "Atividade Recente",
+      "processing": "Processando",
+      "inTransit": "Em Trânsito",
+      "delivered": "Entregue",
+      "last14Days": "Últimos 14 Dias",
+      "etaDueIn": "ETA: Vence em {{hours}}h",
+      "onTime": "No Prazo",
+      "exception": "Exceção",
+      "shipments": "Envios"
+    },
+    "details": {
+      "origin": "Origem",
+      "destination": "Destino",
+      "orderId": "ID do Pedido",
+      "shippingDate": "Data de envio",
+      "cancelOrder": "Cancelar Pedido",
+      "notifyCustomer": "Notificar Cliente",
+      "totalTime": "Tempo Total",
+      "departureTime": "Horário de Partida",
+      "expectedArrival": "Chegada Esperada",
+      "shipmentStatus": "Status do Envio",
+      "days": "{{count}} dias",
+      "hours": "{{count}} horas",
+      "daysHours": "{{days}} dias, {{hours}} horas",
+      "orderPlaced": "Pedido Realizado",
+      "preparingToShip": "Preparando envio",
+      "confirmShipment": "Confirmar Envio",
+      "pickedUp": "Coletado",
+      "inTransitEvent": "Em Trânsito",
+      "outForDeliveryEvent": "Saiu para Entrega",
+      "deliveredEvent": "Entregue"
+    }
+  },
+  "common": {
+    "compare": "Comparar com período anterior",
+    "range": "Intervalo",
+    "export": "Exportar",
+    "refresh": "Atualizar",
+    "seeAll": "Ver tudo"
+  },
+  "kpi": {
+    "mrr": "MRR",
+    "netRevenue": "Receita Líquida",
+    "activeCustomers": "Clientes Ativos",
+    "churn": "Churn",
+    "ltvCac": "LTV:CAC",
+    "nps": "NPS",
+    "deltaVsPrevious": "vs período anterior"
+  },
+  "widgets": {
+    "revenueVsTarget": "Receita vs Meta",
+    "mrrMovements": "Movimentos de MRR",
+    "retention": "Retenção de Clientes",
+    "cohortRetention": "Retenção de Coorte",
+    "regions": "Receita por Região",
+    "topProducts": "Principais Produtos",
+    "pipeline": "Pipeline de Vendas"
+  }
+}

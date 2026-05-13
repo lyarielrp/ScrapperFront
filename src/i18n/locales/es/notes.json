@@ -1,0 +1,21 @@
+{
+    "title": "Notas Inteligentes",
+    "description": "Capture pensamientos, contexto y conocimiento.",
+    "all_notes": "Todas las Notas",
+    "my_notes": "Mis Notas",
+    "shared_with_me": "Compartido conmigo",
+    "new_note": "Nueva Nota",
+    "quick_capture": "Captura Rápida",
+    "loading": "Cargando...",
+    "not_found": "Nota no encontrada",
+    "note_title": "Título de la Nota",
+    "tags": "Etiquetas",
+    "add_tag": "Añadir Etiqueta",
+    "linked_context": "Contexto Vinculado",
+    "link_meeting": "Vincular Reunión",
+    "link_task": "Vincular Tarea",
+    "create_task": "Crear Tarea",
+    "delete_note": "Eliminar Nota",
+    "save_changes": "Guardar Cambios",
+    "search_placeholder": "Buscar notas..."
+}

@@ -1,0 +1,29 @@
+{
+  "brand": "Inmolender",
+  "ariaMainNav": "Main navigation",
+  "expand": "Expand sidebar",
+  "collapse": "Collapse sidebar",
+  "section": {
+    "main": "",
+    "admin": "Administration",
+    "utility": ""
+  },
+  "item": {
+    "home": "Home",
+    "requests": "Requests",
+    "users": "Users",
+    "admin-dashboard": "Global panel",
+    "admin-audit": "Audit log",
+    "admin-storage": "Storage",
+    "settings": "Settings"
+  },
+  "descriptions": {
+    "home": "Overview and shortcuts.",
+    "requests": "Document requests.",
+    "users": "Account users.",
+    "admin-dashboard": "Global accounts view.",
+    "admin-audit": "System events.",
+    "admin-storage": "Storage per account.",
+    "settings": "Preferences and theme."
+  }
+}

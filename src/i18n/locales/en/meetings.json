@@ -1,0 +1,20 @@
+{
+    "title": "Meetings",
+    "description": "Capture context, decisions, and outcomes.",
+    "upcoming": "Upcoming",
+    "past": "Past",
+    "my_meetings": "My Meetings",
+    "new_meeting": "New Meeting",
+    "loading": "Loading...",
+    "not_found": "Meeting not found",
+    "agenda_items": "Agenda Items",
+    "meeting_notes": "Meeting Notes",
+    "participants": "Participants",
+    "outcomes": "Outcomes",
+    "to_task": "To Task",
+    "create_meeting": "Create Meeting",
+    "meeting_title": "Meeting Title",
+    "meeting_date": "Meeting Date",
+    "start_time": "Start Time",
+    "draft_agenda": "Draft Agenda"
+}

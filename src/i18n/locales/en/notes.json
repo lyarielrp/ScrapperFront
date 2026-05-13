@@ -1,0 +1,21 @@
+{
+    "title": "PINNED NOTES",
+    "description": "Track & manage your team progress and strategic thoughts here.",
+    "all_notes": "All Notes",
+    "my_notes": "My Notes",
+    "shared_with_me": "Shared with Me",
+    "new_note": "New Note",
+    "quick_capture": "Quick Capture",
+    "loading": "Loading...",
+    "not_found": "Note not found",
+    "note_title": "Note Title",
+    "tags": "Tags",
+    "add_tag": "Add Tag",
+    "linked_context": "Linked Context",
+    "link_meeting": "Link Meeting",
+    "link_task": "Link Task",
+    "create_task": "Create Task",
+    "delete_note": "Delete Note",
+    "save_changes": "Save Changes",
+    "search_placeholder": "Search notes..."
+}

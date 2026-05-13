@@ -1,0 +1,32 @@
+{
+    "orders": {
+        "order": "Pedido",
+        "details": {
+            "loading": "Cargando pedido...",
+            "actions": "Acciones del pedido",
+            "summary": {
+                "items": "Inventario",
+                "totalPrice": "Ingresos",
+                "shippingPriority": "Prioridad"
+            },
+            "items": {
+                "title": "Artículos del pedido"
+            },
+            "customer": {
+                "title": "Inteligencia del cliente",
+                "shippingTo": "Rastreo logístico"
+            },
+            "payment": {
+                "title": "Liquidación financiera"
+            }
+        },
+        "subtotal": "Total neto",
+        "shipping": "Logística",
+        "tax": "IVA / Impuestos",
+        "discounts": "Créditos de lealtad",
+        "total": "Importe final",
+        "actions": {
+            "track": "Rastrear pedido"
+        }
+    }
+}
